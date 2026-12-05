@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.pixelbadge.studio",
+    "vendor": "PixelBadgeStudio",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:badge_icon",
+    "label": "$string:app_name"
+  }
+}
