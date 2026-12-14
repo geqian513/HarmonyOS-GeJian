@@ -17,4 +17,8 @@
 
 在 HarmonyOS API 17 本地模拟器打开「狼首示例」，开启镜像，在透明区域点绘一格。截图中的原格和对称格均写入画笔色，撤销后二者恢复。在保存后结束应用进程，重启并从作品库打开，再逐格比对画布中心采样。256 格与保存前一致。
 
-[镜像后](screenshots/wolf-mirror-check.png) · [撤销后](screenshots/wolf-undo-check.png) · [重启后](screenshots/wolf-reopened.png) · [运行录屏](demo.mp4)
+[镜像后](screenshots/wolf-mirror-check.png) · [撤销后](screenshots/wolf-undo-check.png) · [重启后](screenshots/wolf-reopened.png)
+
+## 从空白画布创作
+
+[像素草莓完整演示](demo.mp4)展示新建、绘制、预览、命名保存和从作品库重新打开的过程。冷启动恢复测试见上方狼首徽章复测记录。

@@ -34,7 +34,7 @@ node --test tests/pixel-editor.test.mjs
 
 ## 运行演示
 
-[从空白画布画一颗像素草莓（47 秒，60 fps）](docs/strawberry-demo.mp4)
+[从空白画布画一颗像素草莓（47 秒，60 fps）](docs/demo.mp4)
 
 在 HarmonyOS 模拟器中新建作品，开启镜像勾画轮廓，填色后添加叶片、果籽和高光。演示还包括撤销与重做、切换预览背景、命名保存，以及从作品库重新打开画作。视频中的触点和步骤提示为后期标注。
 
@@ -45,5 +45,3 @@ node --test tests/pixel-editor.test.mjs
 | <img src="docs/screenshots/wolf-recovered.png" alt="冷启动恢复的作品库" width="190"> | <img src="docs/screenshots/wolf-editor.png" alt="带有像素画布和调色板的编辑界面" width="190"> | <img src="docs/screenshots/wolf-preview.png" alt="不显示网格线的徽章预览" width="190"> |
 
 查看[测试记录](docs/test-results.md)可复现镜像绘制、区域填色和重启恢复验证。
-
-[查看狼首示例与冷启动恢复录屏](docs/demo.mp4)。录屏演示打开狼首示例、镜像点绘、整笔撤销、保存作品，以及停止进程重启后重新打开作品。
